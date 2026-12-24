@@ -2,28 +2,28 @@
 class Certifly < Formula
   desc "SSH access through a certifly gateway"
   homepage "https://github.com/onesrvnet/certifly"
-  version "0.3.1"
+  version "0.3.2"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/onesrvnet/certifly/releases/download/v0.3.1/certifly_0.3.1_darwin_arm64.tar.gz"
-      sha256 "fa08865bab2eff327bc61bedd3070f7b36564bd658b43ee28ac9d3118a76fca7"
+      url "https://github.com/onesrvnet/certifly/releases/download/v0.3.2/certifly_0.3.2_darwin_arm64.tar.gz"
+      sha256 "141d756c0dfbc5f5bcbbc663c10dafb784d2668f489faf0db7ecca8f14f7ddc9"
     end
     on_intel do
-      url "https://github.com/onesrvnet/certifly/releases/download/v0.3.1/certifly_0.3.1_darwin_amd64.tar.gz"
-      sha256 "acbeafadcab98c177e046dc62b9268cc0882cf8449ff65ddf4928e90dc7692e8"
+      url "https://github.com/onesrvnet/certifly/releases/download/v0.3.2/certifly_0.3.2_darwin_amd64.tar.gz"
+      sha256 "017fa0e09bb2c75398b26afff00ea33bc1ba07c1daad7bb1eea46be0c2e20d9d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/onesrvnet/certifly/releases/download/v0.3.1/certifly_0.3.1_linux_arm64.tar.gz"
-      sha256 "c467422e3f8f152faa4efba292d9fe4ab4f909e55743ebd19251c166a26875b4"
+      url "https://github.com/onesrvnet/certifly/releases/download/v0.3.2/certifly_0.3.2_linux_arm64.tar.gz"
+      sha256 "e1465f113663cbaefbff6eb1b8085302198cc41e2e8650201db770d357ddb892"
     end
     on_intel do
-      url "https://github.com/onesrvnet/certifly/releases/download/v0.3.1/certifly_0.3.1_linux_amd64.tar.gz"
-      sha256 "78a4faf4ec5f03b17624307120ca0a58d4c5b7bf3d2acde5076e43aa653899ea"
+      url "https://github.com/onesrvnet/certifly/releases/download/v0.3.2/certifly_0.3.2_linux_amd64.tar.gz"
+      sha256 "df0d5ee65fc19a75684a41324d9a104e0ace82f6acdcf208d6c72baeb6c8ea9a"
     end
   end
 
